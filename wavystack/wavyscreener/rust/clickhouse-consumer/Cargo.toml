@@ -1,0 +1,18 @@
+[package]
+name = "wavyscreener-clickhouse-consumer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+wavyscreener-common = { path = "../common" }
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rdkafka.workspace = true
+clickhouse.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+time.workspace = true
+uuid.workspace = true
+futures-util.workspace = true

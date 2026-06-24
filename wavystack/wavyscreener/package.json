@@ -1,0 +1,9 @@
+{
+  "name": "wavyscreener",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @wavyscreener/web dev",
+    "build": "pnpm --filter @wavyscreener/web build",
+    "lint": "pnpm --filter @wavyscreener/web lint"
+  }
+}

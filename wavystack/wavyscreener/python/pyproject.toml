@@ -1,0 +1,23 @@
+[project]
+name = "wavyscreener-ai"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "transformers>=4.47.0",
+    "torch>=2.5.0",
+    "onnxruntime>=1.20.0",
+    "confluent-kafka>=2.6.0",
+    "redis>=5.2.0",
+    "clickhouse-connect>=0.8.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+    "numpy>=2.0.0",
+    "scikit-learn>=1.6.0",
+    "lancedb>=0.17.0",
+    "sentence-transformers>=3.3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
