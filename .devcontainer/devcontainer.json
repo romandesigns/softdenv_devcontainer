@@ -24,14 +24,14 @@
   "portsAttributes": {
     "3000": {
       "label": "Web App",
-      "onAutoForward": "openBrowser"
+      "onAutoForward": "notify"
     },
     "3001": {
       "label": "Alt Web App"
     },
     "5173": {
       "label": "Vite App",
-      "onAutoForward": "openBrowser"
+      "onAutoForward": "notify"
     },
     "8080": {
       "label": "API"
@@ -137,6 +137,7 @@
     "SSH_AUTH_SOCK": "/ssh-agent"
   },
   "mounts": [],
+  "runArgs": ["--gpus=all"],
   "postCreateCommand": "bash .devcontainer/installations.sh",
   "remoteUser": "vscode"
 }
