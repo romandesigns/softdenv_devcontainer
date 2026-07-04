@@ -18,7 +18,7 @@
     "ghcr.io/devcontainers/features/java:1": {
       "version": "17"
     },
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {}
   },
   "forwardPorts": [3000, 3001, 5173, 8080, 8081, 8084, 19000, 19001, 19002],
   "portsAttributes": {
